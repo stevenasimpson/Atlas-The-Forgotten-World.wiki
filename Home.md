@@ -4,7 +4,7 @@
 
 Jarrad Marshall: Programmer, Designer  
 Ari Zuo: Artist, Programmer, Designer  
-James Liu: Programmer, Sound, Art 
+James Liu: Programmer, Sound, Art  
 Steven Simpson: Programmer, Designer  
 
 ---
